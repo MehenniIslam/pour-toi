@@ -1,0 +1,5 @@
+# Rien de personnel ne part sur GitHub : seulement docs/ (chiffré) et build.js
+source/
+cle-secrete.txt
+LIEN-SECRET.txt
+LISEZMOI.txt
